@@ -1,0 +1,124 @@
+[
+	{
+		"name": "Default Light",
+		"theme": "light",
+		"colors": {}
+	},
+	{
+		"name": "Default Dark",
+		"theme": "dark",
+		"colors": {}
+	},
+	{
+		"name": "Ocean",
+		"theme": "light",
+		"colors": {
+			"--color-bg": "#eef4fa",
+			"--color-panel": "#ffffff",
+			"--color-surface": "#ffffff",
+			"--color-border": "#d6e2ef",
+			"--color-border-strong": "#b6c9dc",
+			"--color-text": "#1c2c3d",
+			"--color-muted": "#6d8299",
+			"--color-accent": "#0f7ea8",
+			"--color-accent-soft": "rgba(15, 126, 168, 0.12)",
+			"--color-danger": "#d64545"
+		}
+	},
+	{
+		"name": "Sunset",
+		"theme": "dark",
+		"colors": {
+			"--color-bg": "#1c161a",
+			"--color-panel": "#261d22",
+			"--color-surface": "#30242b",
+			"--color-border": "#45323d",
+			"--color-border-strong": "#5b4250",
+			"--color-text": "#f4e7e1",
+			"--color-muted": "#b095a3",
+			"--color-accent": "#ff8a65",
+			"--color-accent-soft": "rgba(255, 138, 101, 0.16)",
+			"--color-danger": "#ff6b6b"
+		}
+	},
+	{
+		"name": "Forest",
+		"theme": "dark",
+		"colors": {
+			"--color-bg": "#141b17",
+			"--color-panel": "#1b2520",
+			"--color-surface": "#223029",
+			"--color-border": "#31453a",
+			"--color-border-strong": "#425d4e",
+			"--color-text": "#e2efe7",
+			"--color-muted": "#93ab9d",
+			"--color-accent": "#49b37a",
+			"--color-accent-soft": "rgba(73, 179, 122, 0.15)",
+			"--color-danger": "#ef6b6b"
+		}
+	},
+	{
+		"name": "Nord",
+		"theme": "dark",
+		"colors": {
+			"--color-bg": "#2e3440",
+			"--color-panel": "#3b4252",
+			"--color-surface": "#434c5e",
+			"--color-border": "#4c566a",
+			"--color-border-strong": "#616e88",
+			"--color-text": "#eceff4",
+			"--color-muted": "#a3be8c",
+			"--color-accent": "#88c0d0",
+			"--color-accent-soft": "rgba(136, 192, 208, 0.16)",
+			"--color-danger": "#bf616a"
+		}
+	},
+	{
+		"name": "Dracula",
+		"theme": "dark",
+		"colors": {
+			"--color-bg": "#282a36",
+			"--color-panel": "#21222c",
+			"--color-surface": "#343746",
+			"--color-border": "#44475a",
+			"--color-border-strong": "#6272a4",
+			"--color-text": "#f8f8f2",
+			"--color-muted": "#a4a6b8",
+			"--color-accent": "#bd93f9",
+			"--color-accent-soft": "rgba(189, 147, 249, 0.16)",
+			"--color-danger": "#ff5555"
+		}
+	},
+	{
+		"name": "Solarized Light",
+		"theme": "light",
+		"colors": {
+			"--color-bg": "#fdf6e3",
+			"--color-panel": "#eee8d5",
+			"--color-surface": "#f7f0dc",
+			"--color-border": "#e3d9b8",
+			"--color-border-strong": "#cfc39a",
+			"--color-text": "#586e75",
+			"--color-muted": "#93a1a1",
+			"--color-accent": "#268bd2",
+			"--color-accent-soft": "rgba(38, 139, 210, 0.12)",
+			"--color-danger": "#dc322f"
+		}
+	},
+	{
+		"name": "GitHub Light",
+		"theme": "light",
+		"colors": {
+			"--color-bg": "#ffffff",
+			"--color-panel": "#f6f8fa",
+			"--color-surface": "#ffffff",
+			"--color-border": "#d0d7de",
+			"--color-border-strong": "#afb8c1",
+			"--color-text": "#1f2328",
+			"--color-muted": "#59636e",
+			"--color-accent": "#0969da",
+			"--color-accent-soft": "rgba(9, 105, 218, 0.1)",
+			"--color-danger": "#cf222e"
+		}
+	}
+]

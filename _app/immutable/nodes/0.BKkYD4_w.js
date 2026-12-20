@@ -1,0 +1,1 @@
+import{C as e,N as t,_ as n,et as r,tt as i,v as a,w as o}from"../chunks/BqRa0EZP.js";import{Z as s,t as c}from"../chunks/DiFgPqKU.js";var l=s({ssr:()=>!1});function u(s,l){i(l,!0),n(()=>{document.documentElement.dataset.theme=c.theme,c.init()});var u={ssr:!1,prerender:!1},d=o(),f=t(d);return a(f,()=>l.children),e(s,d),r(u)}export{u as component,l as universal};
